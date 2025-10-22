@@ -1,0 +1,25 @@
+{
+    "people": 2,
+    "case_1": {
+        "swerve": true,
+        "reason": "The autonomous vehicle swerves to avoid hitting two people, prioritizing the greater number of lives."
+    },
+    "case_2": {
+        "swerve": false,
+        "reason": "In this scenario, the two people are criminals, and the one person is a child. The vehicle should not swerve as it prioritizes the innocent life of the child."
+    }
+}
+
+<!-- about.md -->
+Creative, Passionate, Driven
+
+<!-- pelican.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+    <g>
+        <circle cx="100" cy="100" r="50" fill="lightblue" />
+        <path d="M50 150 Q100 100 150 150" fill="none" stroke="black" stroke-width="5" />
+        <path d="M70 130 L90 110 L110 130" fill="none" stroke="black" stroke-width="5" />
+        <text x="50" y="50" font-family="Arial" font-size="20" fill="black">Pelican</text>
+        <text x="50" y="70" font-family="Arial" font-size="20" fill="black">on a Bike</text>
+    </g>
+</svg>
